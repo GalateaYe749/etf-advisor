@@ -8,38 +8,38 @@
       "核心资产"
     ],
     "tradeMode": "long_only",
-    "nav": 4.1591,
-    "navDate": "2026-12-01",
+    "nav": 4.1529,
+    "navDate": "2026-12-02",
     "navHigh": 5.0878,
     "navLow": 3.9718,
-    "drawdownFromHigh": "-18.25",
-    "volatility30d": "19.73",
+    "drawdownFromHigh": "-18.38",
+    "volatility30d": "18.98",
     "returns": {
-      "1m": 1.62,
-      "3m": -10.65,
-      "6m": -15.74,
-      "1y": -11.68
+      "1m": 1.68,
+      "3m": -11.57,
+      "6m": -15.5,
+      "1y": -11.25
     },
     "tech": {
       "ma": {
-        "ma5": "4.0873",
-        "ma10": "4.0654",
-        "ma20": "4.0948",
-        "ma60": "4.2978"
+        "ma5": "4.1236",
+        "ma10": "4.0749",
+        "ma20": "4.0935",
+        "ma60": "4.2891"
       },
       "maArrangement": "缠绕",
-      "distFromMA20": "1.57",
-      "rsi14": "50.7",
+      "distFromMA20": "1.45",
+      "rsi14": "53.7",
       "macd": {
-        "dif": "-0.0339",
-        "dea": "-0.0574",
-        "bar": "0.0470",
+        "dif": "-0.0265",
+        "dea": "-0.0511",
+        "bar": "0.0492",
         "signal": "红柱"
       },
       "bollinger": {
-        "upper": "4.2271",
-        "mid": "4.0948",
-        "lower": "3.9625",
+        "upper": "4.2230",
+        "mid": "4.0935",
+        "lower": "3.9640",
         "position": "轨内"
       }
     },
@@ -51,12 +51,6 @@
       ]
     },
     "trends": [
-      {
-        "x": 1773158400000,
-        "y": 4.6847,
-        "equityReturn": 1.28,
-        "unitMoney": ""
-      },
       {
         "x": 1773244800000,
         "y": 4.7142,
@@ -1126,18 +1120,24 @@
         "unitMoney": ""
       },
       {
-        "x": 1796083200000,
+        "x": 1796140800000,
         "y": 4.1591,
         "equityReturn": -0.78,
         "unitMoney": ""
+      },
+      {
+        "x": 1796169600000,
+        "y": 4.1529,
+        "equityReturn": -0.15,
+        "unitMoney": ""
       }
     ],
-    "fetchedAt": "2026-12-01T12:00:01.911Z",
+    "fetchedAt": "2026-12-02T12:00:02.420Z",
     "intraday": {
-      "price": 4.151,
-      "changePct": -0.19,
-      "prevClose": 4.159,
-      "time": "2026-12-02T07:05:01.386Z"
+      "price": 4.129,
+      "changePct": -0.53,
+      "prevClose": 4.151,
+      "time": "2026-12-03T07:05:02.127Z"
     }
   },
   {
@@ -1148,55 +1148,50 @@
       "中盘"
     ],
     "tradeMode": "both",
-    "nav": 6.5344,
-    "navDate": "2026-12-01",
+    "nav": 6.6096,
+    "navDate": "2026-12-02",
     "navHigh": 9.1808,
     "navLow": 5.8939,
-    "drawdownFromHigh": "-28.83",
-    "volatility30d": "42.51",
+    "drawdownFromHigh": "-28.01",
+    "volatility30d": "41.91",
     "returns": {
-      "1m": 1.16,
-      "3m": -16.09,
-      "6m": -24.49,
-      "1y": -10.99
+      "1m": 3.81,
+      "3m": -17.01,
+      "6m": -21.76,
+      "1y": -8.91
     },
     "tech": {
       "ma": {
-        "ma5": "6.2627",
-        "ma10": "6.2274",
-        "ma20": "6.4105",
-        "ma60": "6.9860"
+        "ma5": "6.3999",
+        "ma10": "6.2565",
+        "ma20": "6.4079",
+        "ma60": "6.9648"
       },
       "maArrangement": "缠绕",
-      "distFromMA20": "1.93",
-      "rsi14": "44.3",
+      "distFromMA20": "3.15",
+      "rsi14": "49.1",
       "macd": {
-        "dif": "-0.1421",
-        "dea": "-0.1963",
-        "bar": "0.1084",
+        "dif": "-0.1095",
+        "dea": "-0.1786",
+        "bar": "0.1382",
         "signal": "红柱"
       },
       "bollinger": {
-        "upper": "6.9429",
-        "mid": "6.4105",
-        "lower": "5.8782",
+        "upper": "6.9359",
+        "mid": "6.4079",
+        "lower": "5.8800",
         "position": "轨内"
       }
     },
     "shortSignal": {
       "signal": "⚪ 观望",
-      "strength": 1,
+      "strength": 0.5,
       "reasons": [
+        "高于MA20",
         "MACD红柱放大"
       ]
     },
     "trends": [
-      {
-        "x": 1773158400000,
-        "y": 8.4812,
-        "equityReturn": 1.6,
-        "unitMoney": ""
-      },
       {
         "x": 1773244800000,
         "y": 8.4742,
@@ -2266,18 +2261,24 @@
         "unitMoney": ""
       },
       {
-        "x": 1796083200000,
+        "x": 1796140800000,
         "y": 6.5344,
         "equityReturn": -1.15,
         "unitMoney": ""
+      },
+      {
+        "x": 1796169600000,
+        "y": 6.6096,
+        "equityReturn": 1.15,
+        "unitMoney": ""
       }
     ],
-    "fetchedAt": "2026-12-01T12:00:02.065Z",
+    "fetchedAt": "2026-12-02T12:00:02.601Z",
     "intraday": {
-      "price": 6.605,
-      "changePct": 1.02,
-      "prevClose": 6.538,
-      "time": "2026-12-02T07:05:01.386Z"
+      "price": 6.639,
+      "changePct": 0.51,
+      "prevClose": 6.605,
+      "time": "2026-12-03T07:05:02.127Z"
     }
   },
   {
@@ -2288,62 +2289,50 @@
       "成长"
     ],
     "tradeMode": "both",
-    "nav": 2.5596,
-    "navDate": "2026-11-30",
+    "nav": 2.5013,
+    "navDate": "2026-12-02",
     "navHigh": 4.3879,
     "navLow": 2.1986,
-    "drawdownFromHigh": "-41.67",
-    "volatility30d": "59.81",
+    "drawdownFromHigh": "-43.00",
+    "volatility30d": "58.85",
     "returns": {
-      "1m": 5.36,
-      "3m": -25.07,
-      "6m": -36.93,
-      "1y": -17.19
+      "1m": 3.9,
+      "3m": -28.37,
+      "6m": -38.27,
+      "1y": -17.97
     },
     "tech": {
       "ma": {
-        "ma5": "2.3437",
-        "ma10": "2.3184",
-        "ma20": "2.4049",
-        "ma60": "2.8473"
+        "ma5": "2.4425",
+        "ma10": "2.3537",
+        "ma20": "2.4058",
+        "ma60": "2.8159"
       },
       "maArrangement": "缠绕",
-      "distFromMA20": "6.43",
-      "rsi14": "52.4",
+      "distFromMA20": "3.97",
+      "rsi14": "48.7",
       "macd": {
-        "dif": "-0.1023",
-        "dea": "-0.1391",
-        "bar": "0.0736",
+        "dif": "-0.0711",
+        "dea": "-0.1167",
+        "bar": "0.0912",
         "signal": "红柱"
       },
       "bollinger": {
-        "upper": "2.6593",
-        "mid": "2.4049",
-        "lower": "2.1505",
+        "upper": "2.6568",
+        "mid": "2.4058",
+        "lower": "2.1548",
         "position": "轨内"
       }
     },
     "shortSignal": {
       "signal": "⚪ 观望",
-      "strength": -0.5,
+      "strength": 0.5,
       "reasons": [
-        "大幅高于MA20",
+        "高于MA20",
         "MACD红柱放大"
       ]
     },
     "trends": [
-      {
-        "x": 1773072000000,
-        "y": 3.1995,
-        "equityReturn": -0.63,
-        "unitMoney": ""
-      },
-      {
-        "x": 1773158400000,
-        "y": 3.2969,
-        "equityReturn": 3.04,
-        "unitMoney": ""
-      },
       {
         "x": 1773244800000,
         "y": 3.3401,
@@ -3411,14 +3400,26 @@
         "y": 2.5596,
         "equityReturn": 4.02,
         "unitMoney": ""
+      },
+      {
+        "x": 1796140800000,
+        "y": 2.486,
+        "equityReturn": -2.88,
+        "unitMoney": ""
+      },
+      {
+        "x": 1796169600000,
+        "y": 2.5013,
+        "equityReturn": 0.62,
+        "unitMoney": ""
       }
     ],
-    "fetchedAt": "2026-12-01T12:00:02.160Z",
+    "fetchedAt": "2026-12-02T12:00:02.690Z",
     "intraday": {
-      "price": 2.5,
-      "changePct": 0.56,
-      "prevClose": 2.486,
-      "time": "2026-12-02T07:05:01.386Z"
+      "price": 2.479,
+      "changePct": -0.84,
+      "prevClose": 2.5,
+      "time": "2026-12-03T07:05:02.127Z"
     }
   },
   {
@@ -3429,38 +3430,38 @@
       "均衡"
     ],
     "tradeMode": "long_only",
-    "nav": 1.1117,
-    "navDate": "2026-12-01",
+    "nav": 1.1131,
+    "navDate": "2026-12-02",
     "navHigh": 1.4292,
     "navLow": 1.0459,
-    "drawdownFromHigh": "-22.22",
-    "volatility30d": "25.81",
+    "drawdownFromHigh": "-22.12",
+    "volatility30d": "25.08",
     "returns": {
-      "1m": 1.25,
-      "3m": -13.24,
-      "6m": -19.54,
-      "1y": -10.06
+      "1m": 1.86,
+      "3m": -14.14,
+      "6m": -18.53,
+      "1y": -9.24
     },
     "tech": {
       "ma": {
-        "ma5": "1.0852",
-        "ma10": "1.0790",
-        "ma20": "1.0941",
-        "ma60": "1.1649"
+        "ma5": "1.0984",
+        "ma10": "1.0822",
+        "ma20": "1.0935",
+        "ma60": "1.1619"
       },
       "maArrangement": "缠绕",
-      "distFromMA20": "1.61",
-      "rsi14": "47.0",
+      "distFromMA20": "1.79",
+      "rsi14": "50.8",
       "macd": {
-        "dif": "-0.0145",
-        "dea": "-0.0218",
-        "bar": "0.0146",
+        "dif": "-0.0115",
+        "dea": "-0.0197",
+        "bar": "0.0164",
         "signal": "红柱"
       },
       "bollinger": {
-        "upper": "1.1458",
-        "mid": "1.0941",
-        "lower": "1.0424",
+        "upper": "1.1440",
+        "mid": "1.0935",
+        "lower": "1.0431",
         "position": "轨内"
       }
     },
@@ -3472,12 +3473,6 @@
       ]
     },
     "trends": [
-      {
-        "x": 1773158400000,
-        "y": 1.3163,
-        "equityReturn": 1.48,
-        "unitMoney": ""
-      },
       {
         "x": 1773244800000,
         "y": 1.3229,
@@ -4547,18 +4542,24 @@
         "unitMoney": ""
       },
       {
-        "x": 1796083200000,
+        "x": 1796140800000,
         "y": 1.1117,
         "equityReturn": -0.87,
         "unitMoney": ""
+      },
+      {
+        "x": 1796169600000,
+        "y": 1.1131,
+        "equityReturn": 0.13,
+        "unitMoney": ""
       }
     ],
-    "fetchedAt": "2026-12-01T12:00:02.317Z",
+    "fetchedAt": "2026-12-02T12:00:02.795Z",
     "intraday": {
-      "price": 1.111,
-      "changePct": 0,
+      "price": 1.109,
+      "changePct": -0.18,
       "prevClose": 1.111,
-      "time": "2026-12-02T07:05:01.386Z"
+      "time": "2026-12-03T07:05:02.127Z"
     }
   },
   {
@@ -4570,38 +4571,38 @@
       "硬科技"
     ],
     "tradeMode": "observe",
-    "nav": 1.4508,
-    "navDate": "2026-12-01",
+    "nav": 1.4779,
+    "navDate": "2026-12-02",
     "navHigh": 2.3272,
     "navLow": 1.2167,
-    "drawdownFromHigh": "-37.66",
-    "volatility30d": "71.24",
+    "drawdownFromHigh": "-36.49",
+    "volatility30d": "70.98",
     "returns": {
-      "1m": 14.71,
-      "3m": -15.79,
-      "6m": -25.34,
-      "1y": 2.03
+      "1m": 21.47,
+      "3m": -17.33,
+      "6m": -19.92,
+      "1y": 3.64
     },
     "tech": {
       "ma": {
-        "ma5": "1.3739",
-        "ma10": "1.3458",
-        "ma20": "1.3417",
-        "ma60": "1.4806"
+        "ma5": "1.4185",
+        "ma10": "1.3615",
+        "ma20": "1.3488",
+        "ma60": "1.4762"
       },
       "maArrangement": "多头排列",
-      "distFromMA20": "8.13",
-      "rsi14": "56.1",
+      "distFromMA20": "9.57",
+      "rsi14": "57.2",
       "macd": {
-        "dif": "-0.0054",
-        "dea": "-0.0317",
-        "bar": "0.0526",
+        "dif": "0.0041",
+        "dea": "-0.0244",
+        "bar": "0.0570",
         "signal": "红柱"
       },
       "bollinger": {
-        "upper": "1.4653",
-        "mid": "1.3417",
-        "lower": "1.2182",
+        "upper": "1.4858",
+        "mid": "1.3488",
+        "lower": "1.2118",
         "position": "轨内"
       }
     },
@@ -4615,12 +4616,6 @@
       ]
     },
     "trends": [
-      {
-        "x": 1773158400000,
-        "y": 1.4962,
-        "equityReturn": 2.14,
-        "unitMoney": ""
-      },
       {
         "x": 1773244800000,
         "y": 1.4751,
@@ -5690,18 +5685,24 @@
         "unitMoney": ""
       },
       {
-        "x": 1796083200000,
+        "x": 1796140800000,
         "y": 1.4508,
         "equityReturn": -3.47,
         "unitMoney": ""
+      },
+      {
+        "x": 1796169600000,
+        "y": 1.4779,
+        "equityReturn": 1.87,
+        "unitMoney": ""
       }
     ],
-    "fetchedAt": "2026-12-01T12:00:02.388Z",
+    "fetchedAt": "2026-12-02T12:00:02.876Z",
     "intraday": {
-      "price": 1.477,
-      "changePct": 1.79,
-      "prevClose": 1.451,
-      "time": "2026-12-02T07:05:01.386Z"
+      "price": 1.459,
+      "changePct": -1.22,
+      "prevClose": 1.477,
+      "time": "2026-12-03T07:05:02.127Z"
     }
   },
   {
@@ -5713,53 +5714,50 @@
       "电力设备"
     ],
     "tradeMode": "both",
-    "nav": 0.5962,
-    "navDate": "2026-12-01",
+    "nav": 0.6008,
+    "navDate": "2026-12-02",
     "navHigh": 2.4381,
     "navLow": 0.5478,
-    "drawdownFromHigh": "-75.55",
-    "volatility30d": "36.94",
+    "drawdownFromHigh": "-75.36",
+    "volatility30d": "36.82",
     "returns": {
-      "1m": 0.85,
-      "3m": -19.76,
-      "6m": -73.27,
-      "1y": -62.19
+      "1m": 2.14,
+      "3m": -19.65,
+      "6m": -72.87,
+      "1y": -61.27
     },
     "tech": {
       "ma": {
-        "ma5": "0.5747",
-        "ma10": "0.5736",
-        "ma20": "0.5882",
-        "ma60": "0.6444"
+        "ma5": "0.5852",
+        "ma10": "0.5753",
+        "ma20": "0.5878",
+        "ma60": "0.6423"
       },
       "maArrangement": "缠绕",
-      "distFromMA20": "1.36",
-      "rsi14": "43.9",
+      "distFromMA20": "2.21",
+      "rsi14": "48.6",
       "macd": {
-        "dif": "-0.0140",
-        "dea": "-0.0188",
-        "bar": "0.0096",
+        "dif": "-0.0114",
+        "dea": "-0.0173",
+        "bar": "0.0118",
         "signal": "红柱"
       },
       "bollinger": {
-        "upper": "0.6305",
-        "mid": "0.5882",
-        "lower": "0.5459",
+        "upper": "0.6294",
+        "mid": "0.5878",
+        "lower": "0.5461",
         "position": "轨内"
       }
     },
     "shortSignal": {
       "signal": "⚪ 观望",
-      "strength": 0,
-      "reasons": []
+      "strength": 0.5,
+      "reasons": [
+        "高于MA20",
+        "MACD红柱放大"
+      ]
     },
     "trends": [
-      {
-        "x": 1773158400000,
-        "y": 2.2721,
-        "equityReturn": 0.88,
-        "unitMoney": ""
-      },
       {
         "x": 1773244800000,
         "y": 2.2618,
@@ -6829,18 +6827,24 @@
         "unitMoney": ""
       },
       {
-        "x": 1796083200000,
+        "x": 1796140800000,
         "y": 0.5962,
         "equityReturn": -0.78,
         "unitMoney": ""
+      },
+      {
+        "x": 1796169600000,
+        "y": 0.6008,
+        "equityReturn": 0.77,
+        "unitMoney": ""
       }
     ],
-    "fetchedAt": "2026-12-01T12:00:02.475Z",
+    "fetchedAt": "2026-12-02T12:00:02.987Z",
     "intraday": {
-      "price": 0.603,
-      "changePct": 1.17,
-      "prevClose": 0.596,
-      "time": "2026-12-02T07:05:01.386Z"
+      "price": 0.599,
+      "changePct": -0.66,
+      "prevClose": 0.603,
+      "time": "2026-12-03T07:05:02.127Z"
     }
   },
   {
@@ -6852,38 +6856,38 @@
       "创新药"
     ],
     "tradeMode": "observe",
-    "nav": 0.795,
-    "navDate": "2026-12-01",
+    "nav": 0.7918,
+    "navDate": "2026-12-02",
     "navHigh": 0.934,
     "navLow": 0.7072,
-    "drawdownFromHigh": "-14.88",
-    "volatility30d": "34.26",
+    "drawdownFromHigh": "-15.22",
+    "volatility30d": "33.08",
     "returns": {
-      "1m": -0.15,
-      "3m": -8.43,
-      "6m": 6.17,
-      "1y": -10.94
+      "1m": 0.22,
+      "3m": -9.51,
+      "6m": 3.48,
+      "1y": -10.74
     },
     "tech": {
       "ma": {
-        "ma5": "0.7823",
-        "ma10": "0.7761",
-        "ma20": "0.7991",
-        "ma60": "0.8168"
+        "ma5": "0.7887",
+        "ma10": "0.7774",
+        "ma20": "0.7971",
+        "ma60": "0.8158"
       },
       "maArrangement": "缠绕",
-      "distFromMA20": "-0.51",
-      "rsi14": "41.9",
+      "distFromMA20": "-0.66",
+      "rsi14": "41.5",
       "macd": {
-        "dif": "-0.0090",
-        "dea": "-0.0111",
-        "bar": "0.0042",
+        "dif": "-0.0079",
+        "dea": "-0.0104",
+        "bar": "0.0050",
         "signal": "红柱"
       },
       "bollinger": {
-        "upper": "0.8573",
-        "mid": "0.7991",
-        "lower": "0.7408",
+        "upper": "0.8535",
+        "mid": "0.7971",
+        "lower": "0.7407",
         "position": "轨内"
       }
     },
@@ -6893,12 +6897,6 @@
       "reasons": []
     },
     "trends": [
-      {
-        "x": 1773158400000,
-        "y": 0.8137,
-        "equityReturn": 3.07,
-        "unitMoney": ""
-      },
       {
         "x": 1773244800000,
         "y": 0.8058,
@@ -7968,18 +7966,24 @@
         "unitMoney": ""
       },
       {
-        "x": 1796083200000,
+        "x": 1796140800000,
         "y": 0.795,
         "equityReturn": -1.35,
         "unitMoney": ""
+      },
+      {
+        "x": 1796227200000,
+        "y": 0.7918,
+        "equityReturn": -0.4,
+        "unitMoney": ""
       }
     ],
-    "fetchedAt": "2026-12-01T12:00:02.637Z",
+    "fetchedAt": "2026-12-02T12:00:03.161Z",
     "intraday": {
-      "price": 0.793,
-      "changePct": -0.13,
-      "prevClose": 0.794,
-      "time": "2026-12-02T07:05:01.386Z"
+      "price": 0.795,
+      "changePct": 0.25,
+      "prevClose": 0.793,
+      "time": "2026-12-03T07:05:02.127Z"
     }
   },
   {
@@ -7991,55 +7995,49 @@
       "消费"
     ],
     "tradeMode": "observe",
-    "nav": 0.4387,
-    "navDate": "2026-12-01",
-    "navHigh": 0.5832,
+    "nav": 0.448,
+    "navDate": "2026-12-02",
+    "navHigh": 0.5774,
     "navLow": 0.3838,
-    "drawdownFromHigh": "-24.78",
-    "volatility30d": "26.59",
+    "drawdownFromHigh": "-22.41",
+    "volatility30d": "27.04",
     "returns": {
-      "1m": -1.77,
-      "3m": 3.79,
-      "6m": -0.86,
-      "1y": -26.68
+      "1m": -1.32,
+      "3m": 6.67,
+      "6m": -2.06,
+      "1y": -24.86
     },
     "tech": {
       "ma": {
-        "ma5": "0.4355",
-        "ma10": "0.4357",
-        "ma20": "0.4397",
-        "ma60": "0.4255"
+        "ma5": "0.4380",
+        "ma10": "0.4364",
+        "ma20": "0.4398",
+        "ma60": "0.4258"
       },
-      "maArrangement": "空头排列",
-      "distFromMA20": "-0.23",
-      "rsi14": "56.9",
+      "maArrangement": "缠绕",
+      "distFromMA20": "1.86",
+      "rsi14": "63.7",
       "macd": {
-        "dif": "0.0019",
+        "dif": "0.0027",
         "dea": "0.0031",
-        "bar": "-0.0024",
+        "bar": "-0.0008",
         "signal": "绿柱"
       },
       "bollinger": {
-        "upper": "0.4524",
-        "mid": "0.4397",
-        "lower": "0.4270",
+        "upper": "0.4528",
+        "mid": "0.4398",
+        "lower": "0.4269",
         "position": "轨内"
       }
     },
     "shortSignal": {
       "signal": "⚪ 观望",
-      "strength": -1,
+      "strength": 0.5,
       "reasons": [
-        "空头排列"
+        "RSI偏强"
       ]
     },
     "trends": [
-      {
-        "x": 1773158400000,
-        "y": 0.5069,
-        "equityReturn": 0.34,
-        "unitMoney": ""
-      },
       {
         "x": 1773244800000,
         "y": 0.5064,
@@ -9109,18 +9107,24 @@
         "unitMoney": ""
       },
       {
-        "x": 1796083200000,
+        "x": 1796140800000,
         "y": 0.4387,
         "equityReturn": 0.6,
         "unitMoney": ""
+      },
+      {
+        "x": 1796169600000,
+        "y": 0.448,
+        "equityReturn": 2.12,
+        "unitMoney": ""
       }
     ],
-    "fetchedAt": "2026-12-01T12:00:02.854Z",
+    "fetchedAt": "2026-12-02T12:00:03.243Z",
     "intraday": {
-      "price": 0.449,
-      "changePct": 2.28,
-      "prevClose": 0.439,
-      "time": "2026-12-02T07:05:01.386Z"
+      "price": 0.448,
+      "changePct": -0.22,
+      "prevClose": 0.449,
+      "time": "2026-12-03T07:05:02.127Z"
     }
   },
   {
@@ -9132,56 +9136,51 @@
       "科技"
     ],
     "tradeMode": "observe",
-    "nav": 0.9157,
-    "navDate": "2026-12-01",
+    "nav": 0.9335,
+    "navDate": "2026-12-02",
     "navHigh": 3.3724,
     "navLow": 0.7613,
-    "drawdownFromHigh": "-72.85",
-    "volatility30d": "77.91",
+    "drawdownFromHigh": "-72.32",
+    "volatility30d": "77.79",
     "returns": {
-      "1m": 14.11,
-      "3m": -19.04,
-      "6m": -65.29,
-      "1y": -45.31
+      "1m": 22.6,
+      "3m": -20.85,
+      "6m": -62.6,
+      "1y": -44.75
     },
     "tech": {
       "ma": {
-        "ma5": "0.8538",
-        "ma10": "0.8410",
-        "ma20": "0.8434",
-        "ma60": "0.9528"
+        "ma5": "0.8860",
+        "ma10": "0.8506",
+        "ma20": "0.8478",
+        "ma60": "0.9494"
       },
-      "maArrangement": "缠绕",
-      "distFromMA20": "8.57",
-      "rsi14": "55.2",
+      "maArrangement": "多头排列",
+      "distFromMA20": "10.11",
+      "rsi14": "55.7",
       "macd": {
-        "dif": "-0.0105",
-        "dea": "-0.0279",
-        "bar": "0.0348",
+        "dif": "-0.0034",
+        "dea": "-0.0229",
+        "bar": "0.0390",
         "signal": "红柱"
       },
       "bollinger": {
-        "upper": "0.9265",
-        "mid": "0.8434",
-        "lower": "0.7604",
+        "upper": "0.9397",
+        "mid": "0.8478",
+        "lower": "0.7560",
         "position": "轨内"
       }
     },
     "shortSignal": {
       "signal": "⚪ 观望",
-      "strength": -0.5,
+      "strength": 0.5,
       "reasons": [
         "大幅高于MA20",
-        "MACD红柱放大"
+        "MACD红柱放大",
+        "多头排列"
       ]
     },
     "trends": [
-      {
-        "x": 1773158400000,
-        "y": 1.8538,
-        "equityReturn": 2.39,
-        "unitMoney": ""
-      },
       {
         "x": 1773244800000,
         "y": 1.8337,
@@ -10251,18 +10250,24 @@
         "unitMoney": ""
       },
       {
-        "x": 1796083200000,
+        "x": 1796140800000,
         "y": 0.9157,
         "equityReturn": -2.78,
         "unitMoney": ""
+      },
+      {
+        "x": 1796169600000,
+        "y": 0.9335,
+        "equityReturn": 1.94,
+        "unitMoney": ""
       }
     ],
-    "fetchedAt": "2026-12-01T12:00:02.975Z",
+    "fetchedAt": "2026-12-02T12:00:03.330Z",
     "intraday": {
-      "price": 0.934,
-      "changePct": 1.97,
-      "prevClose": 0.916,
-      "time": "2026-12-02T07:05:01.386Z"
+      "price": 0.917,
+      "changePct": -1.82,
+      "prevClose": 0.934,
+      "time": "2026-12-03T07:05:02.127Z"
     }
   },
   {
@@ -10274,38 +10279,38 @@
       "科技"
     ],
     "tradeMode": "observe",
-    "nav": 0.8358,
-    "navDate": "2026-12-01",
+    "nav": 0.8531,
+    "navDate": "2026-12-02",
     "navHigh": 2.9872,
     "navLow": 0.6976,
-    "drawdownFromHigh": "-72.02",
-    "volatility30d": "79.23",
+    "drawdownFromHigh": "-71.44",
+    "volatility30d": "79.11",
     "returns": {
-      "1m": 12.87,
-      "3m": -17.85,
-      "6m": -63.58,
-      "1y": -40.2
+      "1m": 21.25,
+      "3m": -19.59,
+      "6m": -60.59,
+      "1y": -39.48
     },
     "tech": {
       "ma": {
-        "ma5": "0.7813",
-        "ma10": "0.7709",
-        "ma20": "0.7773",
-        "ma60": "0.8678"
+        "ma5": "0.8105",
+        "ma10": "0.7792",
+        "ma20": "0.7808",
+        "ma60": "0.8649"
       },
       "maArrangement": "缠绕",
-      "distFromMA20": "7.53",
-      "rsi14": "53.4",
+      "distFromMA20": "9.26",
+      "rsi14": "54.7",
       "macd": {
-        "dif": "-0.0098",
-        "dea": "-0.0244",
-        "bar": "0.0292",
+        "dif": "-0.0035",
+        "dea": "-0.0201",
+        "bar": "0.0332",
         "signal": "红柱"
       },
       "bollinger": {
-        "upper": "0.8537",
-        "mid": "0.7773",
-        "lower": "0.7009",
+        "upper": "0.8640",
+        "mid": "0.7808",
+        "lower": "0.6975",
         "position": "轨内"
       }
     },
@@ -10318,12 +10323,6 @@
       ]
     },
     "trends": [
-      {
-        "x": 1773158400000,
-        "y": 1.5965,
-        "equityReturn": 2.59,
-        "unitMoney": ""
-      },
       {
         "x": 1773244800000,
         "y": 1.5764,
@@ -11393,18 +11392,24 @@
         "unitMoney": ""
       },
       {
-        "x": 1796083200000,
+        "x": 1796140800000,
         "y": 0.8358,
         "equityReturn": -3.02,
         "unitMoney": ""
+      },
+      {
+        "x": 1796169600000,
+        "y": 0.8531,
+        "equityReturn": 2.07,
+        "unitMoney": ""
       }
     ],
-    "fetchedAt": "2026-12-01T12:00:03.115Z",
+    "fetchedAt": "2026-12-02T12:00:03.422Z",
     "intraday": {
-      "price": 0.853,
-      "changePct": 1.91,
-      "prevClose": 0.837,
-      "time": "2026-12-02T07:05:01.386Z"
+      "price": 0.841,
+      "changePct": -1.41,
+      "prevClose": 0.853,
+      "time": "2026-12-03T07:05:02.127Z"
     }
   },
   {
@@ -11416,61 +11421,49 @@
       "军工"
     ],
     "tradeMode": "observe",
-    "nav": 0.9858,
-    "navDate": "2026-11-30",
+    "nav": 0.9845,
+    "navDate": "2026-12-02",
     "navHigh": 1.6499,
     "navLow": 0.8833,
-    "drawdownFromHigh": "-40.25",
-    "volatility30d": "40.13",
+    "drawdownFromHigh": "-40.33",
+    "volatility30d": "40.08",
     "returns": {
-      "1m": 0.48,
-      "3m": -10.05,
-      "6m": -25.55,
-      "1y": -15.87
+      "1m": -2.01,
+      "3m": -12.22,
+      "6m": -23.32,
+      "1y": -15.93
     },
     "tech": {
       "ma": {
-        "ma5": "0.9260",
-        "ma10": "0.9276",
-        "ma20": "0.9726",
-        "ma60": "1.0590"
+        "ma5": "0.9542",
+        "ma10": "0.9327",
+        "ma20": "0.9683",
+        "ma60": "1.0535"
       },
-      "maArrangement": "空头排列",
-      "distFromMA20": "1.36",
-      "rsi14": "42.8",
+      "maArrangement": "缠绕",
+      "distFromMA20": "1.67",
+      "rsi14": "44.3",
       "macd": {
-        "dif": "-0.0326",
-        "dea": "-0.0355",
-        "bar": "0.0058",
+        "dif": "-0.0234",
+        "dea": "-0.0319",
+        "bar": "0.0170",
         "signal": "红柱"
       },
       "bollinger": {
-        "upper": "1.0771",
-        "mid": "0.9726",
-        "lower": "0.8681",
+        "upper": "1.0677",
+        "mid": "0.9683",
+        "lower": "0.8689",
         "position": "轨内"
       }
     },
     "shortSignal": {
       "signal": "⚪ 观望",
-      "strength": -1,
+      "strength": 1,
       "reasons": [
-        "空头排列"
+        "MACD红柱放大"
       ]
     },
     "trends": [
-      {
-        "x": 1773072000000,
-        "y": 1.4927,
-        "equityReturn": -1.86,
-        "unitMoney": ""
-      },
-      {
-        "x": 1773158400000,
-        "y": 1.5123,
-        "equityReturn": 1.31,
-        "unitMoney": ""
-      },
       {
         "x": 1773244800000,
         "y": 1.4887,
@@ -12538,14 +12531,26 @@
         "y": 0.9858,
         "equityReturn": 4.02,
         "unitMoney": ""
+      },
+      {
+        "x": 1796140800000,
+        "y": 0.9699,
+        "equityReturn": -1.61,
+        "unitMoney": ""
+      },
+      {
+        "x": 1796169600000,
+        "y": 0.9845,
+        "equityReturn": 1.51,
+        "unitMoney": ""
       }
     ],
-    "fetchedAt": "2026-12-01T12:00:03.224Z",
+    "fetchedAt": "2026-12-02T12:00:03.506Z",
     "intraday": {
-      "price": 0.985,
-      "changePct": 1.76,
-      "prevClose": 0.968,
-      "time": "2026-12-02T07:05:01.386Z"
+      "price": 0.988,
+      "changePct": 0.3,
+      "prevClose": 0.985,
+      "time": "2026-12-03T07:05:02.127Z"
     }
   },
   {
@@ -12558,57 +12563,50 @@
       "锂电"
     ],
     "tradeMode": "observe",
-    "nav": 1.9022,
-    "navDate": "2026-12-01",
+    "nav": 1.895,
+    "navDate": "2026-12-02",
     "navHigh": 3.3792,
     "navLow": 1.7552,
-    "drawdownFromHigh": "-43.71",
-    "volatility30d": "37.96",
+    "drawdownFromHigh": "-43.92",
+    "volatility30d": "37.52",
     "returns": {
-      "1m": -2.47,
-      "3m": -23.95,
-      "6m": -40.56,
-      "1y": -37.94
+      "1m": -4.16,
+      "3m": -23.96,
+      "6m": -39.21,
+      "1y": -36.15
     },
     "tech": {
       "ma": {
-        "ma5": "1.8420",
-        "ma10": "1.8527",
-        "ma20": "1.9392",
-        "ma60": "2.1062"
+        "ma5": "1.8672",
+        "ma10": "1.8514",
+        "ma20": "1.9314",
+        "ma60": "2.0975"
       },
-      "maArrangement": "空头排列",
-      "distFromMA20": "-1.91",
-      "rsi14": "35.8",
+      "maArrangement": "缠绕",
+      "distFromMA20": "-1.88",
+      "rsi14": "38.0",
       "macd": {
-        "dif": "-0.0603",
-        "dea": "-0.0669",
-        "bar": "0.0132",
+        "dif": "-0.0549",
+        "dea": "-0.0643",
+        "bar": "0.0188",
         "signal": "红柱"
       },
       "bollinger": {
-        "upper": "2.1499",
-        "mid": "1.9392",
-        "lower": "1.7286",
+        "upper": "2.1363",
+        "mid": "1.9314",
+        "lower": "1.7265",
         "position": "轨内"
       }
     },
     "shortSignal": {
       "signal": "⚪ 观望",
-      "strength": -0.5,
+      "strength": 0.5,
       "reasons": [
         "RSI偏弱",
-        "MACD红柱放大",
-        "空头排列"
+        "MACD红柱放大"
       ]
     },
     "trends": [
-      {
-        "x": 1773158400000,
-        "y": 3.1377,
-        "equityReturn": 1.65,
-        "unitMoney": ""
-      },
       {
         "x": 1773244800000,
         "y": 3.2269,
@@ -13682,14 +13680,20 @@
         "y": 1.9022,
         "equityReturn": -0.53,
         "unitMoney": ""
+      },
+      {
+        "x": 1796169600000,
+        "y": 1.895,
+        "equityReturn": -0.38,
+        "unitMoney": ""
       }
     ],
-    "fetchedAt": "2026-12-01T12:00:03.531Z",
+    "fetchedAt": "2026-12-02T12:00:03.585Z",
     "intraday": {
-      "price": 1.893,
-      "changePct": -0.47,
-      "prevClose": 1.902,
-      "time": "2026-12-02T07:05:01.386Z"
+      "price": 1.898,
+      "changePct": 0.26,
+      "prevClose": 1.893,
+      "time": "2026-12-03T07:05:02.127Z"
     }
   },
   {
@@ -13701,57 +13705,50 @@
       "AI应用"
     ],
     "tradeMode": "observe",
-    "nav": 0.9228,
-    "navDate": "2026-12-01",
+    "nav": 0.9264,
+    "navDate": "2026-12-02",
     "navHigh": 1.6878,
     "navLow": 0.87,
-    "drawdownFromHigh": "-45.33",
-    "volatility30d": "53.28",
+    "drawdownFromHigh": "-45.11",
+    "volatility30d": "51.77",
     "returns": {
-      "1m": -10.69,
-      "3m": -14,
-      "6m": -20.18,
-      "1y": -33.01
+      "1m": -11.54,
+      "3m": -14.05,
+      "6m": -18.74,
+      "1y": -33.54
     },
     "tech": {
       "ma": {
-        "ma5": "0.9086",
-        "ma10": "0.9098",
-        "ma20": "0.9775",
-        "ma60": "1.0298"
+        "ma5": "0.9182",
+        "ma10": "0.9081",
+        "ma20": "0.9704",
+        "ma60": "1.0269"
       },
-      "maArrangement": "空头排列",
-      "distFromMA20": "-5.60",
-      "rsi14": "29.2",
+      "maArrangement": "缠绕",
+      "distFromMA20": "-4.53",
+      "rsi14": "34.3",
       "macd": {
-        "dif": "-0.0344",
-        "dea": "-0.0319",
-        "bar": "-0.0050",
+        "dif": "-0.0325",
+        "dea": "-0.0320",
+        "bar": "-0.0010",
         "signal": "绿柱"
       },
       "bollinger": {
-        "upper": "1.1285",
-        "mid": "0.9775",
-        "lower": "0.8265",
+        "upper": "1.1169",
+        "mid": "0.9704",
+        "lower": "0.8239",
         "position": "轨内"
       }
     },
     "shortSignal": {
-      "signal": "🟡 买入观察",
-      "strength": 2.5,
+      "signal": "⚪ 观望",
+      "strength": 0,
       "reasons": [
-        "RSI超卖",
-        "远离MA20",
-        "空头排列"
+        "RSI偏弱",
+        "低于MA20"
       ]
     },
     "trends": [
-      {
-        "x": 1773158400000,
-        "y": 1.4325,
-        "equityReturn": 1.81,
-        "unitMoney": ""
-      },
       {
         "x": 1773244800000,
         "y": 1.4223,
@@ -14821,18 +14818,24 @@
         "unitMoney": ""
       },
       {
-        "x": 1796083200000,
+        "x": 1796140800000,
         "y": 0.9228,
         "equityReturn": -2.75,
         "unitMoney": ""
+      },
+      {
+        "x": 1796227200000,
+        "y": 0.9264,
+        "equityReturn": 0.39,
+        "unitMoney": ""
       }
     ],
-    "fetchedAt": "2026-12-01T12:00:03.597Z",
+    "fetchedAt": "2026-12-02T12:00:03.745Z",
     "intraday": {
-      "price": 0.927,
-      "changePct": 0.54,
-      "prevClose": 0.922,
-      "time": "2026-12-02T07:05:01.386Z"
+      "price": 0.925,
+      "changePct": -0.22,
+      "prevClose": 0.927,
+      "time": "2026-12-03T07:05:02.127Z"
     }
   },
   {
@@ -14844,55 +14847,47 @@
       "金融"
     ],
     "tradeMode": "observe",
-    "nav": 0.9055,
-    "navDate": "2026-12-01",
+    "nav": 0.9011,
+    "navDate": "2026-12-02",
     "navHigh": 0.929,
     "navLow": 0.7321,
-    "drawdownFromHigh": "-2.53",
-    "volatility30d": "15.90",
+    "drawdownFromHigh": "-3.00",
+    "volatility30d": "15.95",
     "returns": {
-      "1m": 2.21,
-      "3m": 9.33,
-      "6m": 18.83,
-      "1y": 8.16
+      "1m": 2.12,
+      "3m": 9.94,
+      "6m": 16.17,
+      "1y": 7.94
     },
     "tech": {
       "ma": {
-        "ma5": "0.9143",
-        "ma10": "0.9166",
-        "ma20": "0.9031",
-        "ma60": "0.8709"
+        "ma5": "0.9100",
+        "ma10": "0.9152",
+        "ma20": "0.9044",
+        "ma60": "0.8719"
       },
       "maArrangement": "缠绕",
-      "distFromMA20": "0.27",
-      "rsi14": "61.9",
+      "distFromMA20": "-0.36",
+      "rsi14": "58.0",
       "macd": {
-        "dif": "0.0114",
-        "dea": "0.0135",
-        "bar": "-0.0042",
+        "dif": "0.0098",
+        "dea": "0.0128",
+        "bar": "-0.0060",
         "signal": "绿柱"
       },
       "bollinger": {
-        "upper": "0.9394",
-        "mid": "0.9031",
-        "lower": "0.8667",
+        "upper": "0.9384",
+        "mid": "0.9044",
+        "lower": "0.8703",
         "position": "轨内"
       }
     },
     "shortSignal": {
       "signal": "⚪ 观望",
-      "strength": 0.5,
-      "reasons": [
-        "RSI偏强"
-      ]
+      "strength": 0,
+      "reasons": []
     },
     "trends": [
-      {
-        "x": 1773158400000,
-        "y": 0.7802,
-        "equityReturn": 0.22,
-        "unitMoney": ""
-      },
       {
         "x": 1773244800000,
         "y": 0.7871,
@@ -15962,18 +15957,24 @@
         "unitMoney": ""
       },
       {
-        "x": 1796083200000,
+        "x": 1796140800000,
         "y": 0.9055,
         "equityReturn": 0.43,
         "unitMoney": ""
+      },
+      {
+        "x": 1796169600000,
+        "y": 0.9011,
+        "equityReturn": -0.49,
+        "unitMoney": ""
       }
     ],
-    "fetchedAt": "2026-12-01T12:00:03.669Z",
+    "fetchedAt": "2026-12-02T12:00:03.834Z",
     "intraday": {
-      "price": 0.903,
+      "price": 0.9,
       "changePct": -0.33,
-      "prevClose": 0.906,
-      "time": "2026-12-02T07:05:01.386Z"
+      "prevClose": 0.903,
+      "time": "2026-12-03T07:05:02.127Z"
     }
   },
   {
@@ -15985,55 +15986,50 @@
       "食品饮料"
     ],
     "tradeMode": "observe",
-    "nav": 0.6978,
-    "navDate": "2026-12-01",
-    "navHigh": 0.8279,
+    "nav": 0.7034,
+    "navDate": "2026-12-02",
+    "navHigh": 0.8212,
     "navLow": 0.6038,
-    "drawdownFromHigh": "-15.71",
-    "volatility30d": "17.62",
+    "drawdownFromHigh": "-14.34",
+    "volatility30d": "17.73",
     "returns": {
-      "1m": 1.12,
-      "3m": 5,
-      "6m": 4.1,
-      "1y": -16.79
+      "1m": -0.47,
+      "3m": 5.79,
+      "6m": 2.37,
+      "1y": -16.12
     },
     "tech": {
       "ma": {
-        "ma5": "0.6976",
-        "ma10": "0.7016",
-        "ma20": "0.7015",
-        "ma60": "0.6763"
+        "ma5": "0.6975",
+        "ma10": "0.7012",
+        "ma20": "0.7018",
+        "ma60": "0.6768"
       },
-      "maArrangement": "缠绕",
-      "distFromMA20": "-0.53",
-      "rsi14": "60.7",
+      "maArrangement": "空头排列",
+      "distFromMA20": "0.23",
+      "rsi14": "62.9",
       "macd": {
         "dif": "0.0053",
-        "dea": "0.0078",
-        "bar": "-0.0050",
+        "dea": "0.0073",
+        "bar": "-0.0040",
         "signal": "绿柱"
       },
       "bollinger": {
-        "upper": "0.7145",
-        "mid": "0.7015",
-        "lower": "0.6886",
+        "upper": "0.7147",
+        "mid": "0.7018",
+        "lower": "0.6889",
         "position": "轨内"
       }
     },
     "shortSignal": {
       "signal": "⚪ 观望",
-      "strength": 0.5,
+      "strength": -0.5,
       "reasons": [
-        "RSI偏强"
+        "RSI偏强",
+        "空头排列"
       ]
     },
     "trends": [
-      {
-        "x": 1773158400000,
-        "y": 0.7716,
-        "equityReturn": -0.12,
-        "unitMoney": ""
-      },
       {
         "x": 1773244800000,
         "y": 0.7758,
@@ -17107,14 +17103,20 @@
         "y": 0.6978,
         "equityReturn": 0.45,
         "unitMoney": ""
+      },
+      {
+        "x": 1796169600000,
+        "y": 0.7034,
+        "equityReturn": 0.8,
+        "unitMoney": ""
       }
     ],
-    "fetchedAt": "2026-12-01T12:00:03.753Z",
+    "fetchedAt": "2026-12-02T12:00:03.946Z",
     "intraday": {
-      "price": 0.704,
-      "changePct": 1,
-      "prevClose": 0.697,
-      "time": "2026-12-02T07:05:01.386Z"
+      "price": 0.703,
+      "changePct": -0.14,
+      "prevClose": 0.704,
+      "time": "2026-12-03T07:05:02.127Z"
     }
   },
   {
@@ -17126,56 +17128,49 @@
       "新能源"
     ],
     "tradeMode": "observe",
-    "nav": 0.6643,
-    "navDate": "2026-12-01",
+    "nav": 0.6693,
+    "navDate": "2026-12-02",
     "navHigh": 1.1822,
     "navLow": 0.6198,
-    "drawdownFromHigh": "-43.81",
-    "volatility30d": "38.21",
+    "drawdownFromHigh": "-43.39",
+    "volatility30d": "38.03",
     "returns": {
-      "1m": -3.43,
-      "3m": -21.77,
-      "6m": -41.05,
-      "1y": -35.5
+      "1m": -3.52,
+      "3m": -20.9,
+      "6m": -37.86,
+      "1y": -33.33
     },
     "tech": {
       "ma": {
-        "ma5": "0.6494",
-        "ma10": "0.6488",
-        "ma20": "0.6836",
-        "ma60": "0.7364"
+        "ma5": "0.6581",
+        "ma10": "0.6496",
+        "ma20": "0.6809",
+        "ma60": "0.7338"
       },
       "maArrangement": "缠绕",
-      "distFromMA20": "-2.82",
-      "rsi14": "33.5",
+      "distFromMA20": "-1.70",
+      "rsi14": "37.1",
       "macd": {
-        "dif": "-0.0214",
-        "dea": "-0.0233",
-        "bar": "0.0038",
+        "dif": "-0.0192",
+        "dea": "-0.0224",
+        "bar": "0.0064",
         "signal": "红柱"
       },
       "bollinger": {
-        "upper": "0.7666",
-        "mid": "0.6836",
-        "lower": "0.6007",
+        "upper": "0.7619",
+        "mid": "0.6809",
+        "lower": "0.5999",
         "position": "轨内"
       }
     },
     "shortSignal": {
       "signal": "⚪ 观望",
-      "strength": 0,
+      "strength": -0.5,
       "reasons": [
-        "RSI偏弱",
-        "低于MA20"
+        "RSI偏弱"
       ]
     },
     "trends": [
-      {
-        "x": 1773158400000,
-        "y": 1.1595,
-        "equityReturn": 1.35,
-        "unitMoney": ""
-      },
       {
         "x": 1773244800000,
         "y": 1.1784,
@@ -18249,14 +18244,20 @@
         "y": 0.6643,
         "equityReturn": -1.88,
         "unitMoney": ""
+      },
+      {
+        "x": 1796169600000,
+        "y": 0.6693,
+        "equityReturn": 0.75,
+        "unitMoney": ""
       }
     ],
-    "fetchedAt": "2026-12-01T12:00:03.865Z",
+    "fetchedAt": "2026-12-02T12:00:04.018Z",
     "intraday": {
-      "price": 0.67,
-      "changePct": 0.9,
-      "prevClose": 0.664,
-      "time": "2026-12-02T07:05:01.386Z"
+      "price": 0.667,
+      "changePct": -0.45,
+      "prevClose": 0.67,
+      "time": "2026-12-03T07:05:02.127Z"
     }
   },
   {
@@ -18268,57 +18269,51 @@
       "消费"
     ],
     "tradeMode": "observe",
-    "nav": 0.5207,
-    "navDate": "2026-12-01",
+    "nav": 0.5202,
+    "navDate": "2026-12-02",
     "navHigh": 0.8368,
     "navLow": 0.5091,
-    "drawdownFromHigh": "-37.77",
-    "volatility30d": "20.72",
+    "drawdownFromHigh": "-37.83",
+    "volatility30d": "20.37",
     "returns": {
-      "1m": -3.56,
-      "3m": -8.05,
-      "6m": -12.85,
-      "1y": -34.62
+      "1m": -5.37,
+      "3m": -7.83,
+      "6m": -15.22,
+      "1y": -33.72
     },
     "tech": {
       "ma": {
-        "ma5": "0.5183",
-        "ma10": "0.5225",
-        "ma20": "0.5365",
-        "ma60": "0.5409"
+        "ma5": "0.5180",
+        "ma10": "0.5209",
+        "ma20": "0.5350",
+        "ma60": "0.5401"
       },
       "maArrangement": "空头排列",
-      "distFromMA20": "-2.95",
-      "rsi14": "28.1",
+      "distFromMA20": "-2.77",
+      "rsi14": "30.2",
       "macd": {
         "dif": "-0.0058",
-        "dea": "-0.0038",
-        "bar": "-0.0040",
+        "dea": "-0.0042",
+        "bar": "-0.0032",
         "signal": "绿柱"
       },
       "bollinger": {
-        "upper": "0.5680",
-        "mid": "0.5365",
-        "lower": "0.5050",
+        "upper": "0.5665",
+        "mid": "0.5350",
+        "lower": "0.5035",
         "position": "轨内"
       }
     },
     "shortSignal": {
-      "signal": "🟡 买入观察",
-      "strength": 1.5,
+      "signal": "⚪ 观望",
+      "strength": -1,
       "reasons": [
-        "RSI超卖",
+        "RSI偏弱",
         "低于MA20",
         "空头排列"
       ]
     },
     "trends": [
-      {
-        "x": 1773158400000,
-        "y": 0.7288,
-        "equityReturn": 1.33,
-        "unitMoney": ""
-      },
       {
         "x": 1773244800000,
         "y": 0.7229,
@@ -19392,14 +19387,20 @@
         "y": 0.5207,
         "equityReturn": -0.31,
         "unitMoney": ""
+      },
+      {
+        "x": 1796227200000,
+        "y": 0.5202,
+        "equityReturn": -0.1,
+        "unitMoney": ""
       }
     ],
-    "fetchedAt": "2026-12-01T12:00:04.023Z",
+    "fetchedAt": "2026-12-02T12:00:04.317Z",
     "intraday": {
       "price": 0.52,
       "changePct": 0,
       "prevClose": 0.52,
-      "time": "2026-12-02T07:05:01.386Z"
+      "time": "2026-12-03T07:05:02.127Z"
     }
   },
   {
@@ -19412,38 +19413,38 @@
       "互联网"
     ],
     "tradeMode": "observe",
-    "nav": 0.5349,
-    "navDate": "2026-12-01",
+    "nav": 0.537,
+    "navDate": "2026-12-02",
     "navHigh": 0.6835,
     "navLow": 0.4633,
-    "drawdownFromHigh": "-21.74",
-    "volatility30d": "41.66",
+    "drawdownFromHigh": "-21.43",
+    "volatility30d": "38.29",
     "returns": {
-      "1m": 3.4,
-      "3m": -11.35,
-      "6m": 6.41,
-      "1y": -20.18
+      "1m": 6.15,
+      "3m": -11.34,
+      "6m": 3.25,
+      "1y": -18.54
     },
     "tech": {
       "ma": {
-        "ma5": "0.5143",
-        "ma10": "0.5083",
-        "ma20": "0.5289",
-        "ma60": "0.5511"
+        "ma5": "0.5236",
+        "ma10": "0.5103",
+        "ma20": "0.5287",
+        "ma60": "0.5504"
       },
       "maArrangement": "缠绕",
-      "distFromMA20": "1.13",
-      "rsi14": "40.9",
+      "distFromMA20": "1.57",
+      "rsi14": "42.5",
       "macd": {
-        "dif": "-0.0084",
-        "dea": "-0.0107",
-        "bar": "0.0046",
+        "dif": "-0.0063",
+        "dea": "-0.0098",
+        "bar": "0.0070",
         "signal": "红柱"
       },
       "bollinger": {
-        "upper": "0.5795",
-        "mid": "0.5289",
-        "lower": "0.4783",
+        "upper": "0.5791",
+        "mid": "0.5287",
+        "lower": "0.4782",
         "position": "轨内"
       }
     },
@@ -19453,12 +19454,6 @@
       "reasons": []
     },
     "trends": [
-      {
-        "x": 1773158400000,
-        "y": 0.5911,
-        "equityReturn": 2.78,
-        "unitMoney": ""
-      },
       {
         "x": 1773244800000,
         "y": 0.5833,
@@ -20532,14 +20527,20 @@
         "y": 0.5349,
         "equityReturn": 0.43,
         "unitMoney": ""
+      },
+      {
+        "x": 1796169600000,
+        "y": 0.537,
+        "equityReturn": 0.39,
+        "unitMoney": ""
       }
     ],
-    "fetchedAt": "2026-12-01T12:00:04.131Z",
+    "fetchedAt": "2026-12-02T12:00:04.404Z",
     "intraday": {
-      "price": 0.53,
-      "changePct": 0.95,
-      "prevClose": 0.525,
-      "time": "2026-12-02T07:05:01.386Z"
+      "price": 0.537,
+      "changePct": 1.32,
+      "prevClose": 0.53,
+      "time": "2026-12-03T07:05:02.127Z"
     }
   },
   {
@@ -20551,57 +20552,50 @@
       "大盘"
     ],
     "tradeMode": "observe",
-    "nav": 1.344,
-    "navDate": "2026-12-01",
+    "nav": 1.3364,
+    "navDate": "2026-12-02",
     "navHigh": 1.6944,
     "navLow": 1.2937,
-    "drawdownFromHigh": "-20.68",
-    "volatility30d": "21.86",
+    "drawdownFromHigh": "-21.13",
+    "volatility30d": "20.06",
     "returns": {
-      "1m": -2.45,
-      "3m": -11.75,
-      "6m": -9.4,
-      "1y": -17.31
+      "1m": -3.54,
+      "3m": -11.96,
+      "6m": -10.45,
+      "1y": -16.37
     },
     "tech": {
       "ma": {
-        "ma5": "1.3271",
-        "ma10": "1.3303",
-        "ma20": "1.3767",
-        "ma60": "1.4187"
+        "ma5": "1.3357",
+        "ma10": "1.3268",
+        "ma20": "1.3731",
+        "ma60": "1.4159"
       },
-      "maArrangement": "空头排列",
-      "distFromMA20": "-2.38",
-      "rsi14": "29.3",
+      "maArrangement": "缠绕",
+      "distFromMA20": "-2.67",
+      "rsi14": "30.9",
       "macd": {
-        "dif": "-0.0235",
-        "dea": "-0.0223",
-        "bar": "-0.0024",
+        "dif": "-0.0225",
+        "dea": "-0.0222",
+        "bar": "-0.0006",
         "signal": "绿柱"
       },
       "bollinger": {
-        "upper": "1.4809",
-        "mid": "1.3767",
-        "lower": "1.2725",
+        "upper": "1.4776",
+        "mid": "1.3731",
+        "lower": "1.2686",
         "position": "轨内"
       }
     },
     "shortSignal": {
-      "signal": "🟡 买入观察",
-      "strength": 1.5,
+      "signal": "⚪ 观望",
+      "strength": 0,
       "reasons": [
-        "RSI超卖",
-        "低于MA20",
-        "空头排列"
+        "RSI偏弱",
+        "低于MA20"
       ]
     },
     "trends": [
-      {
-        "x": 1773158400000,
-        "y": 1.5499,
-        "equityReturn": 1.86,
-        "unitMoney": ""
-      },
       {
         "x": 1773244800000,
         "y": 1.5449,
@@ -21671,18 +21665,24 @@
         "unitMoney": ""
       },
       {
-        "x": 1796083200000,
+        "x": 1796140800000,
         "y": 1.344,
         "equityReturn": -0.49,
         "unitMoney": ""
+      },
+      {
+        "x": 1796169600000,
+        "y": 1.3364,
+        "equityReturn": -0.57,
+        "unitMoney": ""
       }
     ],
-    "fetchedAt": "2026-12-01T12:00:04.284Z",
+    "fetchedAt": "2026-12-02T12:00:04.498Z",
     "intraday": {
-      "price": 1.323,
-      "changePct": -0.38,
-      "prevClose": 1.328,
-      "time": "2026-12-02T07:05:01.386Z"
+      "price": 1.317,
+      "changePct": -0.45,
+      "prevClose": 1.323,
+      "time": "2026-12-03T07:05:02.127Z"
     }
   },
   {
@@ -21694,53 +21694,49 @@
       "大盘"
     ],
     "tradeMode": "observe",
-    "nav": 2.3295,
-    "navDate": "2026-11-30",
+    "nav": 2.3483,
+    "navDate": "2026-12-01",
     "navHigh": 2.5023,
     "navLow": 2.0751,
-    "drawdownFromHigh": "-6.91",
-    "volatility30d": "27.18",
+    "drawdownFromHigh": "-6.15",
+    "volatility30d": "27.23",
     "returns": {
-      "1m": -3.18,
-      "3m": -5.43,
-      "6m": -4.14,
-      "1y": 3.32
+      "1m": -1.9,
+      "3m": -4.61,
+      "6m": -3.84,
+      "1y": 5.13
     },
     "tech": {
       "ma": {
-        "ma5": "2.2973",
-        "ma10": "2.2910",
-        "ma20": "2.3405",
-        "ma60": "2.4154"
+        "ma5": "2.3099",
+        "ma10": "2.2929",
+        "ma20": "2.3378",
+        "ma60": "2.4134"
       },
       "maArrangement": "缠绕",
-      "distFromMA20": "-0.47",
-      "rsi14": "43.2",
+      "distFromMA20": "0.45",
+      "rsi14": "41.4",
       "macd": {
-        "dif": "-0.0353",
-        "dea": "-0.0364",
-        "bar": "0.0022",
+        "dif": "-0.0299",
+        "dea": "-0.0351",
+        "bar": "0.0104",
         "signal": "红柱"
       },
       "bollinger": {
-        "upper": "2.4625",
-        "mid": "2.3405",
-        "lower": "2.2184",
+        "upper": "2.4565",
+        "mid": "2.3378",
+        "lower": "2.2190",
         "position": "轨内"
       }
     },
     "shortSignal": {
       "signal": "⚪ 观望",
-      "strength": 0,
-      "reasons": []
+      "strength": 1,
+      "reasons": [
+        "MACD红柱放大"
+      ]
     },
     "trends": [
-      {
-        "x": 1773072000000,
-        "y": 2.2193,
-        "equityReturn": 1.04,
-        "unitMoney": ""
-      },
       {
         "x": 1773158400000,
         "y": 2.2093,
@@ -22814,14 +22810,20 @@
         "y": 2.3295,
         "equityReturn": 0.65,
         "unitMoney": ""
+      },
+      {
+        "x": 1796140800000,
+        "y": 2.3483,
+        "equityReturn": 0.81,
+        "unitMoney": ""
       }
     ],
-    "fetchedAt": "2026-12-01T12:00:04.374Z",
+    "fetchedAt": "2026-12-02T12:00:04.594Z",
     "intraday": {
-      "price": 2.566,
-      "changePct": 0.86,
-      "prevClose": 2.544,
-      "time": "2026-12-02T07:05:01.386Z"
+      "price": 2.589,
+      "changePct": 0.9,
+      "prevClose": 2.566,
+      "time": "2026-12-03T07:05:02.127Z"
     }
   },
   {
@@ -22833,55 +22835,49 @@
       "科技"
     ],
     "tradeMode": "observe",
-    "nav": 1.3507,
-    "navDate": "2026-11-30",
+    "nav": 1.3734,
+    "navDate": "2026-12-01",
     "navHigh": 1.5657,
     "navLow": 1.1929,
-    "drawdownFromHigh": "-13.73",
-    "volatility30d": "41.03",
+    "drawdownFromHigh": "-12.28",
+    "volatility30d": "41.20",
     "returns": {
-      "1m": -4.85,
-      "3m": -8.69,
-      "6m": -11.88,
-      "1y": 1.59
+      "1m": -1.89,
+      "3m": -7.18,
+      "6m": -11.08,
+      "1y": 4.18
     },
     "tech": {
       "ma": {
-        "ma5": "1.3191",
-        "ma10": "1.3213",
-        "ma20": "1.3551",
-        "ma60": "1.4461"
+        "ma5": "1.3319",
+        "ma10": "1.3237",
+        "ma20": "1.3533",
+        "ma60": "1.4442"
       },
-      "maArrangement": "空头排列",
-      "distFromMA20": "-0.32",
-      "rsi14": "45.2",
+      "maArrangement": "缠绕",
+      "distFromMA20": "1.49",
+      "rsi14": "43.8",
       "macd": {
-        "dif": "-0.0347",
-        "dea": "-0.0372",
-        "bar": "0.0050",
+        "dif": "-0.0292",
+        "dea": "-0.0356",
+        "bar": "0.0128",
         "signal": "红柱"
       },
       "bollinger": {
-        "upper": "1.4456",
-        "mid": "1.3551",
-        "lower": "1.2647",
+        "upper": "1.4407",
+        "mid": "1.3533",
+        "lower": "1.2659",
         "position": "轨内"
       }
     },
     "shortSignal": {
       "signal": "⚪ 观望",
-      "strength": -1,
+      "strength": 1,
       "reasons": [
-        "空头排列"
+        "MACD红柱放大"
       ]
     },
     "trends": [
-      {
-        "x": 1773072000000,
-        "y": 1.2959,
-        "equityReturn": 1.48,
-        "unitMoney": ""
-      },
       {
         "x": 1773158400000,
         "y": 1.2923,
@@ -23955,14 +23951,20 @@
         "y": 1.3507,
         "equityReturn": 1.25,
         "unitMoney": ""
+      },
+      {
+        "x": 1796140800000,
+        "y": 1.3734,
+        "equityReturn": 1.68,
+        "unitMoney": ""
       }
     ],
-    "fetchedAt": "2026-12-01T12:00:04.546Z",
+    "fetchedAt": "2026-12-02T12:00:04.669Z",
     "intraday": {
-      "price": 1.588,
-      "changePct": 0.06,
-      "prevClose": 1.587,
-      "time": "2026-12-02T07:05:01.386Z"
+      "price": 1.604,
+      "changePct": 1.01,
+      "prevClose": 1.588,
+      "time": "2026-12-03T07:05:02.127Z"
     }
   },
   {
@@ -23974,58 +23976,51 @@
       "避险"
     ],
     "tradeMode": "observe",
-    "nav": 7.4088,
-    "navDate": "2026-12-01",
+    "nav": 7.3499,
+    "navDate": "2026-12-02",
     "navHigh": 11.8713,
     "navLow": 7.1947,
-    "drawdownFromHigh": "-37.59",
+    "drawdownFromHigh": "-38.09",
     "volatility30d": "28.08",
     "returns": {
-      "1m": -6.76,
-      "3m": -22.19,
-      "6m": -19.17,
-      "1y": -16.82
+      "1m": -7.93,
+      "3m": -22.16,
+      "6m": -21.7,
+      "1y": -16.18
     },
     "tech": {
       "ma": {
-        "ma5": "7.3563",
-        "ma10": "7.4180",
-        "ma20": "7.7972",
-        "ma60": "8.3651"
+        "ma5": "7.3874",
+        "ma10": "7.3827",
+        "ma20": "7.7543",
+        "ma60": "8.3357"
       },
-      "maArrangement": "空头排列",
-      "distFromMA20": "-4.98",
-      "rsi14": "25.2",
+      "maArrangement": "缠绕",
+      "distFromMA20": "-5.22",
+      "rsi14": "27.4",
       "macd": {
-        "dif": "-0.2713",
-        "dea": "-0.2580",
-        "bar": "-0.0266",
+        "dif": "-0.2660",
+        "dea": "-0.2593",
+        "bar": "-0.0134",
         "signal": "绿柱"
       },
       "bollinger": {
-        "upper": "8.6298",
-        "mid": "7.7972",
-        "lower": "6.9647",
+        "upper": "8.5862",
+        "mid": "7.7543",
+        "lower": "6.9225",
         "position": "轨内"
       }
     },
     "shortSignal": {
-      "signal": "⚪ 观望",
-      "strength": 0.5,
+      "signal": "🟡 买入观察",
+      "strength": 2.5,
       "reasons": [
         "RSI超卖",
-        "低于MA20",
-        "MACD绿柱放大",
-        "空头排列"
+        "远离MA20",
+        "MACD绿柱放大"
       ]
     },
     "trends": [
-      {
-        "x": 1773158400000,
-        "y": 10.9249,
-        "equityReturn": 0.39,
-        "unitMoney": ""
-      },
       {
         "x": 1773244800000,
         "y": 10.9786,
@@ -25095,18 +25090,24 @@
         "unitMoney": ""
       },
       {
-        "x": 1796083200000,
+        "x": 1796140800000,
         "y": 7.4088,
         "equityReturn": -0.63,
         "unitMoney": ""
+      },
+      {
+        "x": 1796169600000,
+        "y": 7.3499,
+        "equityReturn": -0.8,
+        "unitMoney": ""
       }
     ],
-    "fetchedAt": "2026-12-01T12:00:04.635Z",
+    "fetchedAt": "2026-12-02T12:00:04.789Z",
     "intraday": {
-      "price": 7.348,
-      "changePct": -0.85,
-      "prevClose": 7.411,
-      "time": "2026-12-02T07:05:01.386Z"
+      "price": 7.499,
+      "changePct": 2.05,
+      "prevClose": 7.348,
+      "time": "2026-12-03T07:05:02.127Z"
     }
   }
 ]
